@@ -4,5 +4,6 @@
   "code": "echo.py",
   "uris": {
     "echo": "echo"
-  }
+  },
+  "type": "both"
 }
