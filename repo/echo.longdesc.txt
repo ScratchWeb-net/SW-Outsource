@@ -1,0 +1,7 @@
+Echos input and command back to user.
+
+Output format (text):
+`Argument: {arg}
+Command: {cmd}`
+
+Output format (audio): Same as above, but spoken.
