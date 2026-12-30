@@ -3,7 +3,6 @@
   "desc": "Echos input and command back to user. Useful for testing.",
   "code": "echo.py",
   "uris": {
-    "echo": "echo"
+    "echo": ["echo", "sndecho"]
   },
-  "type": "both"
 }
