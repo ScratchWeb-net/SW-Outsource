@@ -1,7 +1,8 @@
 {
   "name": "Echo",
   "desc": "Echos input and command back to user. Useful for testing.",
-  "code": "echo.py",
+  "longdesc": "https://github.com/ScratchWeb-net/SW-Outsource/raw/refs/heads/main/repo/echo.longdesc.txt",
+  "code": "https://github.com/ScratchWeb-net/SW-Outsource/raw/refs/heads/main/repo/echo.py",
   "uris": {
     "echo": ["echo", "sndecho"]
   }
